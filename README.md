@@ -1,8 +1,8 @@
+[![YOLO Labs](https://raw.githubusercontent.com/yolo-labs-hq/.github/main/profile/headers/videostitcher.png)](https://yololabs.ai/)
+
 # videostitcher
 
-Automated screencast voiceover pipeline. Submit a screen recording plus a short
-brief; the tool analyzes the video, drafts a narration script for you to review,
-generates a voiceover, and stitches it back over the footage.
+Turn a screen recording into a narrated walkthrough. Submit the video and a short brief, review the script, then generate a voiceover and add it to the footage.
 
 The pipeline is a chain of **idempotent stages**, each reading the previous
 stage's artifact from a per-video **project directory** and writing its own:
